@@ -48,4 +48,11 @@ The labs are organized into 6 core technology pillars, containing a total of 50+
 3.  **Visuals**: View `topology.png` or screenshots in each folder for a quick look at the network design.
 
 ---
+
+## ⭐ Support
+
+If this helped you, please consider giving it a star ⭐ — it helps others find this resource too!
+
+---
+
 *This portfolio showcases technical proficiency in enterprise network design, implementation, and security.*
